@@ -1,0 +1,465 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #131313;
+    color: white;
+    font-family: 'Montserrat', 'sans-serif';
+}
+
+::-webkit-scrollbar {
+    width: 15px;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: #2d2d2d;
+    border-radius: 50px;
+}
+
+/* LOGO do site */
+#logo {
+    font-family: 'Syne', 'sans-serif';
+    font-weight: 800;
+    font-size: 25px;
+    position: relative;
+    bottom: 285px;
+    right: 200px;
+    width: 18%;
+}
+
+/* Container de links do menu inicial */
+.inf-inicio {
+    font-family: 'Montserrat', 'sans-serif';
+    margin-left: 10rem;
+    font-weight: 600;
+    font-size: 18px;
+    position: relative;
+    bottom: 370px;
+}
+
+/* Estilo dos links do menu inicial */
+.inf-inicio > a {
+    position: relative;
+    cursor: pointer;
+    text-decoration: none;
+    padding: 0 10px;
+    color: #fff;
+}
+
+/* Linha animada abaixo dos links no hover */
+.inf-inicio > a:after {
+    display: block;
+    content: "";
+    position: absolute;
+    background-color: #fff;
+    height: 2px;
+    width: 0;
+    left: 50%;
+    bottom: -6px;
+    transition: width 0.3s ease 0s, left 0.3s ease 0s;
+}
+
+/* Animação do underline */
+.inf-inicio > a:hover:after {
+    width: 98%;
+    left: 3px;
+}
+
+/* Container da seção de apresentação */
+.inicio {
+    margin: 275px;
+    font-family: 'Bodoni Moda', 'sans-serif';
+    font-size: 25px;
+    font-weight: 600;
+    width: 40%;
+    text-align: justify;
+    letter-spacing: -0.05rem;
+}
+
+/* Linha decorativa abaixo do texto de boas-vindas */
+.inicio > hr {
+    width: 1580px;
+    position: relative;
+    right: 120px;
+    bottom: 88px;
+}
+
+/* Texto de introdução */
+.texto-inicio {
+    position: relative;
+    right: 55px;
+    top: -120px;
+}
+
+#texto-inicio-2 {
+    font-family: 'Montserrat', 'sans-serif';
+    font-size: 18px;
+}
+
+/* Animação do relógio */
+.relogio {
+    width: 500px;
+    padding-left: 60rem;
+    margin-top: -39rem;
+    animation: flutuar 2.8s ease-in-out infinite;
+    transform-origin: center center;
+}
+
+/* Keyframes para animação de flutuação */
+@keyframes flutuar {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0px); }
+}
+
+/* Título da seção de temas */
+#text-temas {
+    font-size: 25px;
+    padding-top: 1rem;
+    margin-top: -180px;
+    letter-spacing: 0.5rem;
+}
+
+/* Container flex dos temas */
+.temas2 {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Bloco de cada tema */
+#bloco {
+    background-color: #1a1a1a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 10rem;
+    border-radius: 0.3rem;
+    padding: 1rem;
+    position: relative;
+    color: white;
+    margin: 30px;
+    height: 300px;
+}
+
+/* Imagem dentro dos blocos */
+img {
+    width: 100%;
+    height: 100%;
+    border-radius: 0.3rem;
+}
+
+/* Container de texto dentro dos blocos */
+#text {
+    margin-top: 0.9rem;
+    line-height: 1;
+}
+
+#text h2 {
+    font-size: 1.2rem;
+    text-align: center;
+    color: white;
+}
+
+#text p {
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+    font-weight: 500;
+}
+
+/* Links padrão */
+a {
+    color: white;
+    cursor: pointer;
+}
+
+a:hover {
+    color: #dcdcdc;
+}
+
+/* Seção de canais */
+.temas-canais {
+    padding-bottom: 200px;
+}
+
+/* Título da seção de canais */
+#text-canais {
+    padding-top: 150px;
+    letter-spacing: 0.5rem;
+}
+
+/* Container flex dos canais */
+.canais {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+/* Bloco de cada canal */
+#bloco-canais {
+    background-color: #1a1a1a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 10rem;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    position: relative;
+    color: white;
+    margin: 30px;
+    height: 40px;
+}
+
+/* Imagem dos canais */
+#bloco-canais > img {
+    width: 25%;
+    height: 120%;
+    border-radius: 5rem;
+    position: relative;
+    right: 4.5rem;
+}
+
+/* Ajustes de posição dos nomes dos canais */
+#canal-1, #canal-3, #canal-8, #canal-9, #canal-10, #canal-11, #canal-12, #canal-14, #canal-4 {
+    font-size: 10px;
+    text-align: center;
+    letter-spacing: 0.2rem;
+    position: relative;
+    bottom: 25px;
+    left: 25px;
+}
+
+/* Outros canais */
+#canal-2, #canal-5, #canal-6, #canal-7, #canal-13 {
+    font-size: 10px;
+    text-align: center;
+    letter-spacing: 0.2rem;
+    position: relative;
+    bottom: 31px;
+    left: 25px;
+}
+
+/* Rodapé final */
+.final {
+    display: flex;
+    background-color: #1a1a1a;
+    position: relative;
+    padding: 120px;
+    justify-content: space-around;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.1rem;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+/* Container de informações no rodapé */
+.inf {
+    position: relative;
+    right: 0;
+    margin-bottom: 20px;
+}
+
+/* Ícones no rodapé */
+#icons-principal {
+    display: flex;
+    gap: 2.5rem;
+    padding-top: 45px;
+    justify-content: center;
+    width: 100%;
+}
+
+/* Estilo dos ícones */
+#icons-principal .icons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 2.5rem;
+    width: 2.5rem;
+    color: white;
+    border-radius: 50%;
+    text-decoration: none;
+}
+
+/* Cor de fundo dos ícones */
+#wpp, #insta, #git, #twit {
+    background-color: #2d2d2d;
+}
+
+/* Responsividade específica para 1366px x 768px */
+@media screen and (max-width: 1366px) {
+    #logo {
+        margin: 6rem 0 0 7rem;
+        width: 15%;
+        font-size: 20px;
+    }
+
+    .inf-inicio {
+        margin-left: 20rem;
+        font-size: 15px;
+    }
+
+    .inicio {
+        margin: 180px;
+        font-size: 20px;
+        width: 65%;
+    }
+
+    .inicio > hr {
+        width: 70rem;
+        right: 3.5rem;
+        bottom: 1rem;
+    }
+
+    .texto-inicio {
+        width: 70%;
+        margin-top: -5rem;
+    }
+
+    .relogio {
+        width: 40%;
+        padding-left: 43rem;
+        margin-top: -20rem;
+    }
+
+    #text-temas {
+        margin-top: 5rem;
+    }
+
+    #temas-canais {
+        scroll-margin-top: -6rem;
+    }
+}
+
+/* Responsividade para telas de até 768px de largura */
+@media screen and (max-width: 768px) {
+    #logo {
+        position: static; 
+        width: 20%; 
+        margin: -2rem auto 0;
+    }
+
+    .inf-inicio {
+        position: static; 
+        margin: -0.5rem auto; 
+        display: flex; 
+        flex-wrap: wrap; 
+        justify-content: center;
+        font-size: 16px;
+    }
+
+    .inf-inicio > a {
+        padding: 20px 8px; 
+    }
+
+    .inf-inicio > a:after {
+        bottom: 1rem;
+    }
+
+    .inicio {
+        margin: 2rem auto 0; 
+        width: 90%; 
+        text-align: center; 
+    }
+
+    .inicio > hr {
+        display: none; 
+    }
+
+    .texto-inicio {
+        width: 90%; 
+        margin: 6rem auto; 
+        text-align: center; 
+    }
+
+    #texto-inicio-2 {
+        font-size: 16px; 
+    }
+
+    .relogio {
+        width: 80%;
+        padding-left: 0; 
+        margin: 50px auto; 
+        display: block; 
+    }
+
+    #text-temas {
+        margin-top: -40px; 
+        font-size: 15px; 
+        text-align: center; 
+        letter-spacing: 0.2rem; 
+    }
+
+    .temas2 {
+        justify-content: center; 
+    }
+
+    #bloco {
+        width: 12rem; 
+        margin: 20px; 
+        height: auto; 
+    }
+
+    #text-canais {
+        padding-top: 80px; 
+        font-size: 22px;
+        text-align: center; 
+        letter-spacing: 0.2rem; 
+    }
+
+    .canais {
+        justify-content: center; 
+    }
+
+    #bloco-canais {
+        width: 12rem; 
+        padding: 1rem; 
+        height: auto; 
+        margin: 15px; 
+    }
+
+    #bloco-canais > img {
+        width: 30%;
+        height: auto;
+        position: static; 
+        margin-bottom: 10px; 
+    }
+
+    #canal-1, #canal-3, #canal-8, #canal-9, #canal-10, #canal-11, #canal-12, #canal-14, #canal-4,
+    #canal-2, #canal-5, #canal-6, #canal-7, #canal-13 {
+        font-size: 12px; 
+        position: static; 
+        text-align: center;
+        letter-spacing: 0.1rem; 
+    }
+
+    .final {
+        flex-direction: column; 
+        padding: 60px 20px;
+        font-size: 14px;
+    }
+
+    .inf {
+        margin-bottom: 30px;
+        text-align: center; 
+    }
+
+    #icons-principal {
+        padding-top: 20px; 
+    }
+
+    #temas-canais {
+        scroll-margin-top: -1rem;
+    }
+}
