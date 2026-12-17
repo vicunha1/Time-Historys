@@ -481,3 +481,18 @@ html,body{max-width:100%;overflow-x:hidden}
   .inicio{font-size:19px;text-align:left}
   #text-temas,#text-canais{letter-spacing:.18rem}
 }
+
+/* Início: texto à esquerda e relógio flutuante à direita, lado a lado */
+.inicio{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(180px,.75fr);column-gap:36px;align-items:center;width:min(1180px,94vw)}
+.inicio>a{grid-column:1/-1}
+.inf-inicio{grid-column:1/-1;justify-content:flex-end}
+.texto-inicio{text-align:left}
+.relogio{width:min(380px,100%);margin:0 auto}
+.inicio>hr{grid-column:1/-1}
+.temas2,.canais{justify-content:center}
+@media(max-width:768px){
+  .inicio{grid-template-columns:minmax(0,1.2fr) minmax(110px,.8fr);column-gap:16px;width:94vw}
+  .texto-inicio{text-align:left;margin:0;width:auto}
+  .relogio{width:100%}
+  .inf-inicio{justify-content:center}
+}
