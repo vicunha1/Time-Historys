@@ -463,3 +463,21 @@ ex
         scroll-margin-top: -1rem;
     }
 }
+/* Responsivo de verdade em qualquer tela, mantendo o tema escuro original */
+*{box-sizing:border-box}
+html,body{max-width:100%;overflow-x:hidden}
+#logo{position:static;display:block;width:min(240px,60vw);margin:24px auto 8px}
+.inf-inicio{position:static;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:center;gap:4px}
+.inicio{margin:48px auto;width:min(760px,92vw)}
+.inicio>hr{width:100%;position:static;margin:18px 0}
+.texto-inicio{position:static;width:auto;margin:0}
+.relogio{display:block;width:min(420px,80vw);padding:0;margin:24px auto}
+#text-temas{margin-top:48px;text-align:center}
+#bloco{width:min(220px,86vw);height:auto;margin:16px}
+#bloco img{height:auto}
+#bloco-canais{width:min(240px,86vw);height:auto;margin:14px}
+.final{padding:56px 20px;gap:24px}
+@media(max-width:768px){
+  .inicio{font-size:19px;text-align:left}
+  #text-temas,#text-canais{letter-spacing:.18rem}
+}
