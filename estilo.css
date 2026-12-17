@@ -509,3 +509,12 @@ html,body{max-width:100%;overflow-x:hidden}
   .inf-inicio{margin-top:26px;margin-bottom:34px}
   .texto-inicio h1{font-size:clamp(24px,7.4vw,32px);white-space:nowrap}
 }
+
+/* Caixinha de vídeo dentro do site */
+#video-modal{position:fixed;inset:0;z-index:80;background:rgba(0,0,0,.78);display:flex;align-items:center;justify-content:center;padding:18px}
+#video-modal[hidden]{display:none}
+.video-caixa{width:min(920px,100%);background:#111;border-radius:20px;padding:16px;position:relative}
+#video-fechar{position:absolute;right:10px;top:6px;background:transparent;border:0;color:#fff;font-size:34px;cursor:pointer;z-index:2}
+.video-frame{aspect-ratio:16/9;background:#000;border-radius:14px;overflow:hidden}
+.video-frame iframe{width:100%;height:100%;border:0}
+#video-nova-aba{display:inline-block;margin-top:12px;color:#fff;font-weight:700}

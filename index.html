@@ -285,5 +285,29 @@
     </div>
 </div>
 </section>
+<div id="video-modal" hidden role="dialog" aria-modal="true" aria-label="Vídeo do Time History's">
+  <div class="video-caixa">
+    <button id="video-fechar" type="button" aria-label="Fechar vídeo">×</button>
+    <div class="video-frame"><iframe id="video-youtube" title="Vídeo aula" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+    <a id="video-nova-aba" href="#" target="_blank" rel="noopener">Abrir no YouTube em nova aba</a>
+  </div>
+</div>
+<script>
+const modal=document.getElementById('video-modal'),frame=document.getElementById('video-youtube'),novaAba=document.getElementById('video-nova-aba');
+document.querySelectorAll('a[href*="youtu.be/"],a[href*="youtube.com/watch"]').forEach(link=>{
+  link.addEventListener('click',event=>{
+    const id=(link.href.match(/youtu\.be\/([^?&]+)/)||link.href.match(/[?&]v=([^&]+)/)||[])[1];
+    if(!id)return;
+    event.preventDefault();
+    frame.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';
+    novaAba.href=link.href;
+    modal.hidden=false;
+  });
+});
+function fecharVideo(){modal.hidden=true;frame.src=''}
+document.getElementById('video-fechar').onclick=fecharVideo;
+modal.addEventListener('click',e=>{if(e.target===modal)fecharVideo()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')fecharVideo()});
+</script>
 </body>
 </html>
