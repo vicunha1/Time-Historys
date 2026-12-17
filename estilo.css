@@ -496,3 +496,16 @@ html,body{max-width:100%;overflow-x:hidden}
   .relogio{width:100%}
   .inf-inicio{justify-content:center}
 }
+
+/* Logo menor; PC logo esquerda/tópicos direita; celular centro com respiro */
+#logo{width:min(170px,46vw);margin:18px auto 4px}
+.inf-inicio{margin-top:22px;margin-bottom:30px}
+@media(min-width:769px){
+  .inicio>a{grid-column:1;justify-self:start}
+  .inf-inicio{grid-column:2;justify-self:end;align-self:center;margin:0}
+}
+@media(max-width:768px){
+  #logo{width:min(130px,42vw);margin:16px auto 2px}
+  .inf-inicio{margin-top:26px;margin-bottom:34px}
+  .texto-inicio h1{font-size:clamp(24px,7.4vw,32px);white-space:nowrap}
+}
